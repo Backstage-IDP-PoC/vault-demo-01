@@ -2,17 +2,17 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 
 metadata:
-  name: 
-  description: Service 
+  name:  vault-demo-01
+  description: Service  vault-demo-01
 
   annotations:
-    github.com/project-slug: Backstage-IDP-PoC/
+    github.com/project-slug: Backstage-IDP-PoC/ vault-demo-01
     backstage.io/techdocs-ref: dir:.
-    jenkins.io/job-full-name: Backstage_PoC//main
-    argocd/app-name: 
-    backstage.io/kubernetes-id: 
+    jenkins.io/job-full-name: Backstage_PoC/ vault-demo-01/main
+    argocd/app-name:  vault-demo-01
+    backstage.io/kubernetes-id:  vault-demo-01
     backstage.io/kubernetes-namespace: default
-    sonarqube.org/project-key: 
+    sonarqube.org/project-key:  vault-demo-01
     
 spec:
   type: service
